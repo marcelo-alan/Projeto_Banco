@@ -1,0 +1,14 @@
+[
+    {
+        "tipo": "ContaCorrente",
+        "titular": "Maria",
+        "saldo": -200,
+        "limite": 500
+    },
+    {
+        "tipo": "ContaPoupanca",
+        "titular": "Jo\u00e3o",
+        "saldo": 450,
+        "cofrinho": 50
+    }
+]
